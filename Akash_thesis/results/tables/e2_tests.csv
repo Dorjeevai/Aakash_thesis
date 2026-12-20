@@ -1,0 +1,5 @@
+test,comparison,statistic,p,holm_p
+5x2cv paired t-test,logreg vs rf,-2.0737230955575052,0.09279931904299812,0.18559863808599625
+5x2cv paired t-test,logreg vs xgb,-0.7997181636251095,0.4601631696627154,0.4601631696627154
+corrected resampled t-test,logreg vs rf,-1.0353550919641314,0.3108233538080779,
+corrected resampled t-test,logreg vs xgb,-0.6900025856061662,0.4968112310746834,

@@ -1,0 +1,3 @@
+subset,n,at_risk,at_risk_pct
+train_validation,519,80,15.41
+holdout,130,20,15.38

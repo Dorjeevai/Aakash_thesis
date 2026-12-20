@@ -1,0 +1,12 @@
+\begin{tabular}{lccccccc}
+\toprule
+Model & PR-AUC & ROC-AUC & Recall & Precision & F1 & MCC & Accuracy \\
+\midrule
+Majority baseline & 0.154 $\pm$ 0.001 & 0.500 $\pm$ 0.000 & 0.000 $\pm$ 0.000 & 0.000 $\pm$ 0.000 & 0.000 $\pm$ 0.000 & 0.000 $\pm$ 0.000 & 0.846 $\pm$ 0.001 \\
+Logistic regression & 0.832 $\pm$ 0.063 & 0.961 $\pm$ 0.016 & 0.600 $\pm$ 0.136 & 0.840 $\pm$ 0.085 & 0.690 $\pm$ 0.099 & 0.664 $\pm$ 0.098 & 0.920 $\pm$ 0.021 \\
+Decision tree & 0.796 $\pm$ 0.066 & 0.938 $\pm$ 0.032 & 0.710 $\pm$ 0.099 & 0.789 $\pm$ 0.103 & 0.739 $\pm$ 0.061 & 0.701 $\pm$ 0.068 & 0.923 $\pm$ 0.018 \\
+Random forest & \textbf{0.891 $\pm$ 0.043} & \textbf{0.974 $\pm$ 0.014} & 0.625 $\pm$ 0.111 & \textbf{0.856 $\pm$ 0.093} & 0.713 $\pm$ 0.070 & 0.688 $\pm$ 0.069 & 0.924 $\pm$ 0.015 \\
+SVM (RBF) & 0.821 $\pm$ 0.065 & 0.958 $\pm$ 0.018 & 0.485 $\pm$ 0.318 & 0.636 $\pm$ 0.374 & 0.535 $\pm$ 0.324 & 0.518 $\pm$ 0.311 & 0.904 $\pm$ 0.038 \\
+XGBoost & 0.863 $\pm$ 0.055 & 0.969 $\pm$ 0.014 & \textbf{0.738 $\pm$ 0.116} & 0.803 $\pm$ 0.094 & \textbf{0.763 $\pm$ 0.082} & \textbf{0.727 $\pm$ 0.093} & 0.930 $\pm$ 0.023 \\
+\bottomrule
+\end{tabular}

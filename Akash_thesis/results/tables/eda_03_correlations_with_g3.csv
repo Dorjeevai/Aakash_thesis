@@ -1,0 +1,16 @@
+variable,pearson,spearman
+G2,0.919,0.944
+G1,0.826,0.883
+failures,-0.393,-0.448
+Medu,0.24,0.284
+studytime,0.25,0.275
+Fedu,0.212,0.235
+Dalc,-0.205,-0.208
+Walc,-0.177,-0.171
+absences,-0.091,-0.159
+traveltime,-0.127,-0.147
+freetime,-0.123,-0.128
+health,-0.099,-0.106
+goout,-0.088,-0.105
+age,-0.107,-0.066
+famrel,0.063,0.048

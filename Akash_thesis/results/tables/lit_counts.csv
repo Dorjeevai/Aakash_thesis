@@ -1,0 +1,25 @@
+group,item,n
+all empirical,studies,30
+all empirical,use_prior_grades,9
+all empirical,discuss_timing,14
+all empirical,more_than_one_horizon,6
+all empirical,report_pr_auc,0
+all empirical,report_accuracy,15
+all empirical,statistical_test,1
+all empirical,produce_explanations,11
+all empirical,evaluate_explanations,3
+all empirical,assess_fairness,7
+all empirical,use_uci_data,5
+empirical 2023-2026,studies,26
+empirical 2023-2026,use_prior_grades,6
+empirical 2023-2026,discuss_timing,13
+empirical 2023-2026,more_than_one_horizon,4
+empirical 2023-2026,report_pr_auc,0
+empirical 2023-2026,report_accuracy,13
+empirical 2023-2026,statistical_test,0
+empirical 2023-2026,produce_explanations,11
+empirical 2023-2026,evaluate_explanations,3
+empirical 2023-2026,assess_fairness,6
+empirical 2023-2026,use_uci_data,4
+reviews,studies,9
+all,studies,39

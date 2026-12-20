@@ -1,0 +1,12 @@
+model,parameter,modal_value,share_of_folds
+Logistic regression,C,0.1,0.84
+Decision tree,max_depth,3,0.52
+Decision tree,min_samples_leaf,10,0.6
+Random forest,max_depth,5.0,0.52
+Random forest,min_samples_leaf,1,0.56
+Random forest,n_estimators,200,0.52
+SVM (RBF),C,1.0,0.44
+SVM (RBF),gamma,0.01,0.8
+XGBoost,learning_rate,0.05,0.8
+XGBoost,max_depth,3,0.6
+XGBoost,n_estimators,200,0.84

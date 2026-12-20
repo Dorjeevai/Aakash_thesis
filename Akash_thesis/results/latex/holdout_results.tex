@@ -1,0 +1,39 @@
+\begin{tabular}{lllcccccc}
+\toprule
+Horizon & Model & Threshold & Holdout PR-AUC & 95\% CI & CV PR-AUC & Recall & Precision & At risk found \\
+\midrule
+A & Majority baseline & default & 0.154 & 0.092 to 0.223 & 0.154 $\pm$ 0.001 & 0.000 & 0.000 & 0 of 20 \\
+A & Logistic regression & default & 0.326 & 0.195 to 0.533 & 0.495 $\pm$ 0.078 & 0.050 & 0.250 & 1 of 20 \\
+A & Logistic regression & tuned & 0.326 & 0.195 to 0.533 & 0.495 $\pm$ 0.078 & 0.500 & 0.385 & 10 of 20 \\
+A & Decision tree & default & 0.304 & 0.171 to 0.511 & 0.416 $\pm$ 0.091 & 0.350 & 0.350 & 7 of 20 \\
+A & Decision tree & tuned & 0.304 & 0.171 to 0.511 & 0.416 $\pm$ 0.091 & 0.450 & 0.333 & 9 of 20 \\
+A & Random forest & default & 0.435 & 0.265 to 0.685 & 0.543 $\pm$ 0.102 & 0.050 & 0.333 & 1 of 20 \\
+A & Random forest & tuned & 0.435 & 0.265 to 0.685 & 0.543 $\pm$ 0.102 & 0.700 & 0.483 & 14 of 20 \\
+A & SVM (RBF) & default & 0.365 & 0.225 to 0.605 & 0.499 $\pm$ 0.090 & 0.000 & 0.000 & 0 of 20 \\
+A & SVM (RBF) & tuned & 0.365 & 0.225 to 0.605 & 0.499 $\pm$ 0.090 & 0.400 & 0.471 & 8 of 20 \\
+A & XGBoost & default & 0.304 & 0.182 to 0.521 & 0.531 $\pm$ 0.091 & 0.200 & 0.364 & 4 of 20 \\
+A & XGBoost & tuned & 0.304 & 0.182 to 0.521 & 0.531 $\pm$ 0.091 & 0.450 & 0.391 & 9 of 20 \\
+B & Majority baseline & default & 0.154 & 0.092 to 0.215 & 0.154 $\pm$ 0.001 & 0.000 & 0.000 & 0 of 20 \\
+B & Logistic regression & default & 0.608 & 0.407 to 0.811 & 0.726 $\pm$ 0.091 & 0.400 & 0.533 & 8 of 20 \\
+B & Logistic regression & tuned & 0.608 & 0.407 to 0.811 & 0.726 $\pm$ 0.091 & 0.900 & 0.514 & 18 of 20 \\
+B & Decision tree & default & 0.603 & 0.402 to 0.799 & 0.666 $\pm$ 0.116 & 0.800 & 0.640 & 16 of 20 \\
+B & Decision tree & tuned & 0.603 & 0.402 to 0.799 & 0.666 $\pm$ 0.116 & 0.800 & 0.552 & 16 of 20 \\
+B & Random forest & default & 0.654 & 0.457 to 0.853 & 0.756 $\pm$ 0.099 & 0.600 & 0.632 & 12 of 20 \\
+B & Random forest & tuned & 0.654 & 0.457 to 0.853 & 0.756 $\pm$ 0.099 & 0.800 & 0.533 & 16 of 20 \\
+B & SVM (RBF) & default & 0.566 & 0.373 to 0.770 & 0.693 $\pm$ 0.085 & 0.150 & 0.429 & 3 of 20 \\
+B & SVM (RBF) & tuned & 0.566 & 0.373 to 0.770 & 0.693 $\pm$ 0.085 & 0.750 & 0.484 & 15 of 20 \\
+B & XGBoost & default & 0.545 & 0.364 to 0.794 & 0.723 $\pm$ 0.103 & 0.700 & 0.609 & 14 of 20 \\
+B & XGBoost & tuned & 0.545 & 0.364 to 0.794 & 0.723 $\pm$ 0.103 & 0.650 & 0.591 & 13 of 20 \\
+C & Majority baseline & default & 0.154 & 0.092 to 0.215 & 0.154 $\pm$ 0.001 & 0.000 & 0.000 & 0 of 20 \\
+C & Logistic regression & default & 0.769 & 0.599 to 0.917 & 0.832 $\pm$ 0.063 & 0.600 & 0.706 & 12 of 20 \\
+C & Logistic regression & tuned & 0.769 & 0.599 to 0.917 & 0.832 $\pm$ 0.063 & 0.850 & 0.586 & 17 of 20 \\
+C & Decision tree & default & 0.838 & 0.687 to 0.949 & 0.796 $\pm$ 0.066 & 0.900 & 0.643 & 18 of 20 \\
+C & Decision tree & tuned & 0.838 & 0.687 to 0.949 & 0.796 $\pm$ 0.066 & 0.900 & 0.643 & 18 of 20 \\
+C & Random forest & default & 0.873 & 0.751 to 0.964 & 0.891 $\pm$ 0.043 & 0.650 & 0.812 & 13 of 20 \\
+C & Random forest & tuned & 0.873 & 0.751 to 0.964 & 0.891 $\pm$ 0.043 & 0.850 & 0.586 & 17 of 20 \\
+C & SVM (RBF) & default & 0.841 & 0.682 to 0.959 & 0.821 $\pm$ 0.065 & 0.700 & 0.824 & 14 of 20 \\
+C & SVM (RBF) & tuned & 0.841 & 0.682 to 0.959 & 0.821 $\pm$ 0.065 & 0.850 & 0.680 & 17 of 20 \\
+C & XGBoost & default & 0.846 & 0.700 to 0.954 & 0.863 $\pm$ 0.055 & 0.750 & 0.652 & 15 of 20 \\
+C & XGBoost & tuned & 0.846 & 0.700 to 0.954 & 0.863 $\pm$ 0.055 & 0.750 & 0.652 & 15 of 20 \\
+\bottomrule
+\end{tabular}

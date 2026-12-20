@@ -1,0 +1,5 @@
+model,horizon,shap_vs_perm_spearman
+logreg,A,0.226 ± 0.232
+rf,A,0.212 ± 0.237
+logreg,B,0.106 ± 0.253
+rf,B,0.186 ± 0.270

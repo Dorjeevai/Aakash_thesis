@@ -1,0 +1,3 @@
+group,n,mean_G1,mean_G2,zero_absences_pct,G2_at_or_above_10,G2_zero,fisher_p_zero_absences
+G3 = 0,15,7.07,3.8,100.0,0,7,3.2e-07
+Rest,634,11.5,11.75,36.12,504,0,

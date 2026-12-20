@@ -1,0 +1,25 @@
+model,horizon,attribute,rule,gap,eod,eod_ci_low,eod_ci_high,dpd,ppd
+logreg,A,sex,global,F minus M,-0.140 ± 0.029,-0.322,0.046,-0.098 ± 0.017,-0.064 ± 0.025
+logreg,A,address,global,R minus U,0.197 ± 0.080,0.011,0.374,0.229 ± 0.031,-0.014 ± 0.025
+logreg,A,Medu_band,global,largest minus smallest,0.380 ± 0.101,0.225,0.595,0.346 ± 0.028,0.103 ± 0.037
+logreg,A,Fedu_band,global,largest minus smallest,0.474 ± 0.028,0.277,0.692,0.340 ± 0.023,0.166 ± 0.022
+logreg,A,address,group_address,R minus U,0.022 ± 0.077,-0.165,0.203,0.148 ± 0.032,0.014 ± 0.019
+logreg,A,sex,group_sex,F minus M,0.005 ± 0.041,-0.189,0.194,-0.021 ± 0.009,-0.098 ± 0.015
+logreg,B,sex,global,F minus M,-0.040 ± 0.038,-0.189,0.118,-0.063 ± 0.014,-0.058 ± 0.014
+logreg,B,address,global,R minus U,-0.025 ± 0.055,-0.187,0.131,0.157 ± 0.014,-0.103 ± 0.048
+logreg,B,Medu_band,global,largest minus smallest,0.114 ± 0.053,0.089,0.332,0.248 ± 0.015,0.130 ± 0.029
+logreg,B,Fedu_band,global,largest minus smallest,0.279 ± 0.056,0.136,0.52,0.274 ± 0.019,0.095 ± 0.017
+logreg,B,address,group_address,R minus U,-0.064 ± 0.056,-0.221,0.089,0.134 ± 0.017,-0.065 ± 0.043
+logreg,B,sex,group_sex,F minus M,-0.045 ± 0.037,-0.188,0.115,-0.069 ± 0.021,-0.050 ± 0.036
+rf,A,sex,global,F minus M,-0.010 ± 0.038,-0.199,0.174,-0.076 ± 0.015,-0.009 ± 0.044
+rf,A,address,global,R minus U,0.047 ± 0.075,-0.127,0.25,0.174 ± 0.027,-0.048 ± 0.040
+rf,A,Medu_band,global,largest minus smallest,0.455 ± 0.044,0.265,0.647,0.329 ± 0.020,0.111 ± 0.038
+rf,A,Fedu_band,global,largest minus smallest,0.315 ± 0.074,0.143,0.568,0.269 ± 0.019,0.140 ± 0.048
+rf,A,address,group_address,R minus U,-0.037 ± 0.066,-0.23,0.16,0.142 ± 0.028,-0.034 ± 0.016
+rf,A,sex,group_sex,F minus M,0.000 ± 0.035,-0.189,0.176,-0.058 ± 0.022,-0.039 ± 0.047
+rf,B,sex,global,F minus M,0.105 ± 0.054,-0.065,0.291,-0.011 ± 0.008,-0.093 ± 0.054
+rf,B,address,global,R minus U,0.111 ± 0.032,-0.055,0.273,0.142 ± 0.017,-0.075 ± 0.054
+rf,B,Medu_band,global,largest minus smallest,0.241 ± 0.069,0.117,0.469,0.176 ± 0.030,0.237 ± 0.071
+rf,B,Fedu_band,global,largest minus smallest,0.212 ± 0.060,0.092,0.451,0.223 ± 0.019,0.116 ± 0.072
+rf,B,address,group_address,R minus U,-0.010 ± 0.072,-0.185,0.148,0.093 ± 0.026,0.014 ± 0.040
+rf,B,sex,group_sex,F minus M,0.005 ± 0.060,-0.161,0.165,-0.068 ± 0.016,0.020 ± 0.041

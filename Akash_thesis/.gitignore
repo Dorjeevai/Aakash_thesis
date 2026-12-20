@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# LaTeX build files
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.log
+*.lot
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+thesis/_import/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+thesis/main.pdf
+
+# Kept on this machine only, not pushed: thesis source, project notes,
+# supervisor documents and the student's own notes
+thesis/
+docs/
+reference/
+supervisorfeedback.txt
+fixes.txt
+CLAUDE.md

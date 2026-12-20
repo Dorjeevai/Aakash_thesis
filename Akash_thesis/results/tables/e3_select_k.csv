@@ -1,0 +1,16 @@
+model,k,folds
+logreg,10,21
+logreg,20,4
+logreg,all,0
+dtree,10,11
+dtree,20,7
+dtree,all,7
+rf,10,5
+rf,20,9
+rf,all,11
+svm,10,14
+svm,20,7
+svm,all,4
+xgb,10,8
+xgb,20,4
+xgb,all,13

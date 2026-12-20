@@ -1,0 +1,9 @@
+model,horizon,method,mean_pairwise_spearman,mean_top5_jaccard
+logreg,A,shap,0.702,0.588
+logreg,A,perm,0.287,0.477
+rf,A,shap,0.877,0.743
+rf,A,perm,0.313,0.436
+logreg,B,shap,0.692,0.584
+logreg,B,perm,0.223,0.372
+rf,B,shap,0.891,0.738
+rf,B,perm,0.195,0.298

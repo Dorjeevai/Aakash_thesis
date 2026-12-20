@@ -1,0 +1,31 @@
+\begin{tabular}{llccccc}
+\toprule
+Model & Treatment & PR-AUC & Folds better & Recall & F1 & MCC \\
+\midrule
+Logistic regression & none & 0.495 $\pm$ 0.078 & 0 & 0.228 $\pm$ 0.082 & 0.327 $\pm$ 0.097 & 0.318 $\pm$ 0.103 \\
+Logistic regression & weighted & 0.492 $\pm$ 0.079 & 12 & 0.650 $\pm$ 0.100 & 0.473 $\pm$ 0.059 & 0.368 $\pm$ 0.078 \\
+Logistic regression & smote & 0.509 $\pm$ 0.091 & 15 & 0.647 $\pm$ 0.111 & 0.483 $\pm$ 0.070 & 0.380 $\pm$ 0.090 \\
+Logistic regression & threshold & 0.495 $\pm$ 0.078 & 0 & 0.600 $\pm$ 0.118 & 0.480 $\pm$ 0.062 & 0.378 $\pm$ 0.076 \\
+Logistic regression & select & 0.533 $\pm$ 0.105 & 18 & 0.247 $\pm$ 0.128 & 0.340 $\pm$ 0.152 & 0.329 $\pm$ 0.158 \\
+Decision tree & none & 0.416 $\pm$ 0.091 & 0 & 0.398 $\pm$ 0.160 & 0.431 $\pm$ 0.132 & 0.362 $\pm$ 0.124 \\
+Decision tree & weighted & 0.430 $\pm$ 0.096 & 14 & 0.688 $\pm$ 0.153 & 0.463 $\pm$ 0.059 & 0.363 $\pm$ 0.084 \\
+Decision tree & smote & 0.418 $\pm$ 0.090 & 14 & 0.570 $\pm$ 0.187 & 0.454 $\pm$ 0.070 & 0.360 $\pm$ 0.079 \\
+Decision tree & threshold & 0.416 $\pm$ 0.091 & 0 & 0.552 $\pm$ 0.171 & 0.467 $\pm$ 0.081 & 0.373 $\pm$ 0.102 \\
+Decision tree & select & 0.431 $\pm$ 0.089 & 8 & 0.355 $\pm$ 0.130 & 0.417 $\pm$ 0.114 & 0.359 $\pm$ 0.111 \\
+Random forest & none & 0.543 $\pm$ 0.102 & 0 & 0.087 $\pm$ 0.070 & 0.149 $\pm$ 0.112 & 0.201 $\pm$ 0.140 \\
+Random forest & weighted & 0.536 $\pm$ 0.105 & 12 & 0.412 $\pm$ 0.248 & 0.412 $\pm$ 0.199 & 0.365 $\pm$ 0.163 \\
+Random forest & smote & 0.557 $\pm$ 0.096 & 15 & 0.403 $\pm$ 0.139 & 0.473 $\pm$ 0.124 & 0.418 $\pm$ 0.131 \\
+Random forest & threshold & 0.543 $\pm$ 0.102 & 0 & 0.630 $\pm$ 0.144 & 0.504 $\pm$ 0.076 & 0.410 $\pm$ 0.093 \\
+Random forest & select & 0.545 $\pm$ 0.102 & 7 & 0.133 $\pm$ 0.121 & 0.202 $\pm$ 0.153 & 0.239 $\pm$ 0.148 \\
+SVM (RBF) & none & 0.499 $\pm$ 0.090 & 0 & 0.062 $\pm$ 0.129 & 0.087 $\pm$ 0.174 & 0.081 $\pm$ 0.167 \\
+SVM (RBF) & weighted & 0.485 $\pm$ 0.095 & 12 & 0.670 $\pm$ 0.111 & 0.484 $\pm$ 0.057 & 0.383 $\pm$ 0.077 \\
+SVM (RBF) & smote & 0.498 $\pm$ 0.103 & 12 & 0.610 $\pm$ 0.142 & 0.475 $\pm$ 0.089 & 0.371 $\pm$ 0.112 \\
+SVM (RBF) & threshold & 0.499 $\pm$ 0.090 & 0 & 0.537 $\pm$ 0.124 & 0.481 $\pm$ 0.080 & 0.383 $\pm$ 0.099 \\
+SVM (RBF) & select & 0.519 $\pm$ 0.097 & 13 & 0.068 $\pm$ 0.126 & 0.099 $\pm$ 0.175 & 0.109 $\pm$ 0.183 \\
+XGBoost & none & 0.531 $\pm$ 0.091 & 0 & 0.347 $\pm$ 0.104 & 0.425 $\pm$ 0.101 & 0.371 $\pm$ 0.110 \\
+XGBoost & weighted & 0.513 $\pm$ 0.108 & 11 & 0.482 $\pm$ 0.101 & 0.471 $\pm$ 0.088 & 0.374 $\pm$ 0.103 \\
+XGBoost & smote & 0.542 $\pm$ 0.096 & 14 & 0.388 $\pm$ 0.087 & 0.445 $\pm$ 0.095 & 0.371 $\pm$ 0.114 \\
+XGBoost & threshold & 0.531 $\pm$ 0.091 & 0 & 0.652 $\pm$ 0.140 & 0.500 $\pm$ 0.065 & 0.406 $\pm$ 0.083 \\
+XGBoost & select & 0.505 $\pm$ 0.111 & 3 & 0.347 $\pm$ 0.118 & 0.425 $\pm$ 0.114 & 0.374 $\pm$ 0.119 \\
+\bottomrule
+\end{tabular}

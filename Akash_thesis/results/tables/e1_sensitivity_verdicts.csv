@@ -1,0 +1,3 @@
+analysis,rule,holds,verdict
+S1,every model's A_noq mean within one fold-SD of its A mean,True,questionnaire caveat immaterial
+S3,model ranking at each horizon unchanged and no mean moves by more than one fold-SD,False,zero-G3 decision material

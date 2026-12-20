@@ -1,0 +1,17 @@
+check,passed,value
+"shape is (649, 33)",True,"(649, 33)"
+no missing values,True,0
+no duplicate rows,True,0
+G1-G3 range is 0-19,True,0-19
+100 at risk (15.41%),True,100 (15.41%)
+382 students in both files,True,382
+15 rows with G3 = 0,True,15
+all G3 = 0 rows have absences = 0,True,15
+content fingerprint matches,True,39c84f705e3a40af100a8cb4d580b2ff8831a1e4b49192dec0d841b05f4ef11d
+every predictor has a type,True,32
+Horizon A is in dataset column order,True,
+"feature set sizes 29, 30, 31, 21, 31, 32",True,"{'A': 29, 'B': 30, 'C': 31, 'A_noq': 21, 'B_abs': 31, 'C_abs': 32}"
+G3 in no feature set,True,
+absences in no main set,True,
+G1 not in A or A_noq,True,
+"G2 not in A, A_noq, B or B_abs",True,

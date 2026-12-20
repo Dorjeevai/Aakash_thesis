@@ -1,0 +1,15 @@
+attribute,level,n,at_risk
+sex,F,383,50
+sex,M,266,50
+address,R,197,44
+address,U,452,56
+Medu,0,6,0
+Medu,1,143,37
+Medu,2,186,27
+Medu,3,139,22
+Medu,4,175,14
+Fedu,0,7,0
+Fedu,1,174,45
+Fedu,2,209,31
+Fedu,3,131,10
+Fedu,4,128,14

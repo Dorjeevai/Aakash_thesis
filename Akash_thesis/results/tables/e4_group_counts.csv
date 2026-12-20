@@ -1,0 +1,11 @@
+attribute,group,n,at_risk,evaluable
+sex,F,303,40,True
+sex,M,216,40,True
+address,R,164,35,True
+address,U,355,45,True
+Medu_band,high,254,30,True
+Medu_band,low,113,29,True
+Medu_band,medium,152,21,True
+Fedu_band,high,209,18,True
+Fedu_band,low,138,36,True
+Fedu_band,medium,172,26,True
